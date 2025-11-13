@@ -31,6 +31,7 @@ logs
 
 # Windows image file caches
 Thumbs.db
+.env
 
 # Folder config file
 Desktop.ini

@@ -1,0 +1,157 @@
+/* Responsive overrides for MyEMS admin UI - mobile improvements
+   Conservative changes only; do not alter JS or backend.
+*/
+
+/* Make layout fluid and hide fixed sidebars on small screens */
+@media (max-width: 991px) {
+  /* Hide the left navbar/sidebar to free horizontal space */
+  nav.navbar-static-side,
+  .navbar-static-side,
+  .sidebar,
+  .sidebard-panel {
+    display: none !important;
+    width: 0 !important;
+    height: auto !important;
+    visibility: visible;
+  }
+
+  /* Ensure page wrapper uses full width */
+  #page-wrapper,
+  .wrapper,
+  .wrapper-content {
+    margin: 0 !important;
+    padding: 10px !important;
+  }
+
+  /* Make top navbar compact */
+  .navbar-top-links li {
+    display: inline-block; /* keep icons visible */
+  }
+
+  .nav > li > a {
+    padding: 10px 12px !important;
+    font-size: 14px !important;
+  }
+
+  /* Improve panel spacing and readability */
+  .panel,
+  .widget,
+  .ibox {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-bottom: 12px !important;
+    padding: 10px !important;
+  }
+
+  .panel-heading,
+  .ibox-title {
+    font-size: 16px !important;
+    padding: 10px !important;
+  }
+
+  /* Scale controls for touch */
+  .btn,
+  .form-control,
+  .input-group-addon {
+    font-size: 15px !important;
+    padding: 10px 12px !important;
+  }
+
+  /* Make big modals full width */
+  .modal-lg {
+    width: 100% !important;
+    margin: 10px !important;
+  }
+
+  /* Tables: allow horizontal scroll instead of overflowing */
+  .table-responsive,
+  .dataTables_wrapper,
+  table {
+    display: block;
+    width: 100% !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Charts and SVGs: be fluid */
+  .flot-chart,
+  .flot-chart-content,
+  .chart-box,
+  .svgGraphic svg {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 160px !important;
+  }
+
+  /* Dashboard buttons/images scale down */
+  .dashboard-btn,
+  .dashboard-btn img,
+  .dashboard-right div {
+    position: relative !important;
+    right: auto !important;
+    top: auto !important;
+    text-align: center !important;
+    font-size: 20px !important;
+  }
+
+  /* Logo and headings */
+  .logo,
+  .logopng,
+  img.dashboard-logo {
+    width: auto !important;
+    max-width: 60% !important;
+    height: auto !important;
+  }
+
+  /* Make forms stack nicely */
+  .form-inline .form-group,
+  .input-group {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 8px !important;
+  }
+
+  /* Reduce large paddings used on desktop */
+  .paddingtop {
+    padding-top: 8% !important;
+  }
+
+  .margincenter {
+    width: 90% !important;
+  }
+}
+
+/* Extra small phones: increase touch targets, reduce font sizes slightly */
+@media (max-width: 420px) {
+  .nav > li > a {
+    padding: 8px 10px !important;
+    font-size: 13px !important;
+  }
+
+  .panel-heading,
+  .ibox-title {
+    font-size: 15px !important;
+  }
+
+  .btn {
+    padding: 8px 10px !important;
+    font-size: 14px !important;
+  }
+
+  .header-login h1 {
+    font-size: 28px !important;
+    line-height: 1.1 !important;
+  }
+
+  .loginform .panel-body {
+    padding: 6% 6% 6% 6% !important;
+  }
+}
+
+/* Utility: ensure elements that expect full width behave on small screens */
+@media (max-width: 991px) {
+  .full-width-mobile {
+    width: 100% !important;
+    display: block !important;
+  }
+}

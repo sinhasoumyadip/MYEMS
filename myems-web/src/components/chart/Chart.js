@@ -10,7 +10,7 @@ const Chart = ({ config, ...rest }) => {
     new ChartFunc(ctx, config);
   }, [chartRef, config]);
 
-  return <canvas ref={chartRef} {...rest} />;
+  return <canvas ref={chartRef} {...rest} />;           
 };
 
 Chart.propTypes = { config: PropTypes.object.isRequired };

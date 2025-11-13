@@ -1,9 +1,11 @@
 export const version = '5.10.0';
 export const navbarBreakPoint = 'xl'; // Vertical navbar breakpoint
 export const topNavbarBreakpoint = 'lg';
-// export const APIBaseURL = 'http://127.0.0.1:8000';
+// For local development, use direct API connection
+export const APIBaseURL = 'http://127.0.0.1:8000';
+// For production with proxy, use this instead:
+// export const APIBaseURL = window.location.protocol + '//' + window.location.hostname + ':' + window.location.port + '/api';
 // export const APIBaseURL = 'http://myems.cloud:8000';
-export const APIBaseURL = window.location.protocol + '//' + window.location.hostname + ':' + window.location.port + '/api';
 export const settings = {
   isFluid: true,
   isRTL: false,

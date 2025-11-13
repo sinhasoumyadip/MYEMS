@@ -1,0 +1,144 @@
+/* Responsive overrides for MyEMS web frontend
+   Conservative CSS-only changes to improve mobile layout across pages.
+   Do not modify app logic—only visual adjustments.
+*/
+
+/* Base improvements for small and medium screens */
+@media (max-width: 991px) {
+  /* Make main content full width */
+  .main,
+  #root,
+  #main,
+  .app,
+  .container,
+  .container-fluid {
+    width: 100% !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Hide any fixed sidebars / panels to give space to content */
+  .sidebar,
+  .left-panel,
+  .sidebar-collapse,
+  .app-sidebar,
+  nav[role="navigation"],
+  .nav-sidebar {
+    display: none !important;
+    width: 0 !important;
+    visibility: hidden !important;
+  }
+
+  /* Make header compact */
+  header,
+  .app-header,
+  .site-header,
+  .topbar {
+    padding: 8px 12px !important;
+  }
+
+  /* Improve touch targets */
+  button,
+  .btn,
+  .form-control,
+  input[type="text"],
+  input[type="email"],
+  select,
+  .select,
+  .input-group-addon {
+    padding: 10px 12px !important;
+    font-size: 15px !important;
+  }
+
+  /* Forms stacked layout */
+  .form-inline .form-group,
+  .form-row,
+  .row .col,
+  .row [class*="col-"] {
+    display: block !important;
+    width: 100% !important;
+    margin-bottom: 8px !important;
+  }
+
+  /* Make cards/panels full width */
+  .card,
+  .panel,
+  .widget,
+  .box,
+  .chart-card {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 12px !important;
+  }
+
+  /* Tables: horizontal scrolling rather than overflow */
+  .table-responsive,
+  table,
+  .dataTables_wrapper {
+    display: block !important;
+    width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  /* Charts and maps: responsive */
+  .map,
+  .chart,
+  .chart-container,
+  .svgGraphic svg {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 180px !important;
+  }
+
+  /* Make modals nearly full-screen */
+  .modal-dialog,
+  .modal-lg {
+    width: 96% !important;
+    margin: 10px auto !important;
+  }
+
+  /* Reduce large fixed paddings */
+  .page-heading,
+  .page-title {
+    font-size: 18px !important;
+  }
+
+  /* Images scale */
+  img,
+  .img-responsive,
+  .logo,
+  .brand {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+}
+
+/* Extra small phones: make touch targets a bit larger and text readable */
+@media (max-width: 420px) {
+  body,
+  .main,
+  .container,
+  .panel {
+    font-size: 14px !important;
+  }
+
+  .btn {
+    padding: 10px 14px !important;
+    font-size: 15px !important;
+  }
+
+  .header-title,
+  .page-title {
+    font-size: 16px !important;
+  }
+}
+
+/* Lightweight utility for forcing full-width elements on mobile */
+@media (max-width: 991px) {
+  .full-width-mobile {
+    display: block !important;
+    width: 100% !important;
+  }
+}
